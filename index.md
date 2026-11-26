@@ -9,7 +9,7 @@
 4. **Quảng cáo.** Ứng dụng hiển thị quảng cáo của Google AdMob. Bộ công cụ quảng cáo (Google Mobile Ads SDK) có thể thu thập và chia sẻ với Google các thông tin như địa chỉ IP, mã định danh quảng cáo của thiết bị, tương tác với quảng cáo và thông tin chẩn đoán để hiển thị quảng cáo, thống kê và chống gian lận. Tại Khu vực Kinh tế châu Âu và Anh, ứng dụng hỏi sự đồng ý của bạn trước khi hiển thị quảng cáo cá nhân hoá, và bạn có thể đổi lựa chọn bất kỳ lúc nào ở nút "Tuỳ chọn quyền riêng tư" trên màn hình chính. Bạn có thể tắt cá nhân hoá quảng cáo hoặc đặt lại mã quảng cáo trong Cài đặt Android > Google > Quảng cáo. Xem chính sách của Google: https://policies.google.com/privacy
 5. **Độ tuổi.** Ứng dụng dành cho người từ 13 tuổi trở lên, không nhắm tới trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập dữ liệu của trẻ em dưới 13 tuổi.
 6. **Chia sẻ dữ liệu.** Chúng tôi không bán dữ liệu. Dữ liệu chỉ đến Google qua quảng cáo như mô tả ở mục 4.
-7. **Liên hệ.** [EMAIL_LIEN_HE]. Chính sách này có thể được cập nhật; bản mới sẽ đăng tại đường link này.
+7. **Liên hệ.** [laixuannam925@gmail.com]. Chính sách này có thể được cập nhật; bản mới sẽ đăng tại đường link này.
 
 ## English
 **Effective date:** 25 Nov 2026
@@ -20,4 +20,4 @@
 4. **Ads.** The app shows ads from Google AdMob. The Google Mobile Ads SDK may collect and share with Google data such as IP address, the device advertising ID, ad interactions and diagnostics, for advertising, analytics and fraud prevention. In the European Economic Area and the UK the app asks for your consent before showing personalised ads, and you can change your choice any time with the "Privacy options" button on the main screen. You can turn off ad personalisation or reset your advertising ID in Android Settings > Google > Ads. Google's policy: https://policies.google.com/privacy
 5. **Age.** The app is intended for people aged 13 and over. It is not directed to children under 13 and we do not knowingly collect data from children under 13.
 6. **Sharing.** We do not sell data. Data reaches Google only through ads as described in section 4.
-7. **Contact.** [CONTACT_EMAIL]. We may update this policy; the latest version will be published at this link.
+7. **Contact.** [laixuannam925@gmail.com]. We may update this policy; the latest version will be published at this link.
